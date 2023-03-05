@@ -27,7 +27,7 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
     ```ps1 
     python3 -m pip install -U -r requirements.txt
     ```
-5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the credentials and passwords in it.
+5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the config parameters, credentials and passwords in it.
 
 6. 
 
