@@ -1,1 +1,1 @@
-https://github.com/Aluerie/AlueBot/wiki/%F0%9F%9B%A0%EF%B8%8FRunning-Installation-guide
+* [🛠️Running Installation guide](https://github.com/Aluerie/AlueBot/wiki/%F0%9F%9B%A0%EF%B8%8FRunning-Installation-guide)
