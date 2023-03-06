@@ -19,7 +19,7 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 3. Activate the venv with (for powershell-based terminal)
 
     ```ps1
-    ./venv/Scripts/activate.ps1
+    ./venv/Scripts/Activate.ps1
     ```
     Note: this step depends on your terminal and system, i.e. linux users use `source ./venv/bin/activate` here.
 
