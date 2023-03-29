@@ -35,7 +35,7 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python main.py` to run the bot locally. 
 
-1. User `sudo nano /etc/systemd/system/aluebot.service` and paste the following text into it
+1. Use `sudo nano /etc/systemd/system/aluebot.service` and paste the following text into it
 
 ```ini
 [Unit]
