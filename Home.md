@@ -1,1 +1,1 @@
-Welcome to the AlueBot wiki!
+Welcome to the LueByt wiki!
