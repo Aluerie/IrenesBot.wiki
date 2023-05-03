@@ -16,12 +16,13 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
     ```ps1
     python3 -m venv venv
     ```
-3. Activate the venv with (for powershell-based terminal)
+3. Activate the venv with
 
     ```ps1
-    ./venv/Scripts/Activate.ps1
+    ./venv/Scripts/Activate.ps1  # for powershell-based terminal
+    source ./venv/bin/activate   # linux
     ```
-    Note: this step depends on your terminal and system, i.e. linux users use `source ./venv/bin/activate` here.
+    Note: as noted this step depends on your terminal and system
 
 4. Install dependencies with
     ```ps1 
@@ -39,7 +40,7 @@ Myself, I use `systemd` for process managing. So I will leave the note for it. Y
 
 ```ini
 [Unit]
-Description=aluebot
+Description=luebyt
 After=network-online.target
 
 [Service]
