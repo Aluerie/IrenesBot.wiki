@@ -4,12 +4,12 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 ## Installation/Running Steps
 
-0. Python `3.10` or higher is required.
+0. Python `3.12` or higher is required. Previous versions can work with some minimal code tweaking.
 1. Clone the repository with 
    
    ```ps1
-   git clone https://github.com/Aluerie/LueByt
-   cd ./LueByt
+   git clone https://github.com/Aluerie/Irene_s_Bot
+   cd ./Irene_s_Bot
    ```
 2. Set up venv with
 
@@ -34,9 +34,9 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 ## Systemd
 
-Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python main.py` to run the bot locally. 
+Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python __main__.py` to run the bot locally. 
 
-1. Use `sudo nano /etc/systemd/system/luebyt.service` and paste the following text into it
+1. Use `sudo nano /etc/systemd/system/luebyt.service` (`luebyt` is a previous name of this repository, my vps still has it like that, #todo: rename it to `irenesbot`) and paste the following text into it
 
 ```ini
 [Unit]
@@ -46,7 +46,7 @@ After=network-online.target
 [Service]
 Type=simple
 WorkingDirectory=/home/ubuntu/LueByt/
-ExecStart=/home/ubuntu/LueByt/venv/bin/python main.py
+ExecStart=/home/ubuntu/LueByt/venv/bin/python3.12 __main__.py
 User=ubuntu
 Restart=always
 
