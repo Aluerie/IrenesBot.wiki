@@ -36,19 +36,20 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python __main__.py` to run the bot locally. 
 
-1. Use `sudo nano /etc/systemd/system/luebyt.service` (`luebyt` is a previous name of this repository, my vps still has it like that, #todo: rename it to `irenesbot`) and paste the following text into it
+1. Use `sudo nano /etc/systemd/system/irenesbot.service` and paste the following text into it
 
 ```ini
 [Unit]
-Description=luebyt
+Description=irenesbot
 After=network-online.target
 
 [Service]
 Type=simple
-WorkingDirectory=/home/ubuntu/LueByt/
-ExecStart=/home/ubuntu/LueByt/venv/bin/python3.12 __main__.py
+WorkingDirectory=/home/ubuntu/Irene_s_Bot/
+ExecStart=/home/ubuntu/Irene_s_Bot/venv/bin/python3.12 __main__.py
 User=ubuntu
 Restart=always
+RestartSec=10
 
 [Install]
 WantedBy=multi-user.target
@@ -59,13 +60,13 @@ sudo systemctl daemon-reload
 ```
 3. Enable the service on the boot with 
 ```bash
-sudo systemctl enable luebyt
+sudo systemctl enable irenesbot
 ```
 4. Now cook-book for commands which are somewhat self-explanatory
 ```
-sudo systemctl start luebyt
-sudo systemctl restart luebyt
-sudo systemctl stop luebyt
-sudo systemctl status luebyt
-sudo journalctl -u luebyt -e
+sudo systemctl start irenesbot
+sudo systemctl restart irenesbot
+sudo systemctl stop irenesbot
+sudo systemctl status irenesbot
+sudo journalctl -u irenesbot -e
 ```
