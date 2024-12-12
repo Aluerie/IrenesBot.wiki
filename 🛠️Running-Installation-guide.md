@@ -9,8 +9,8 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
    
    ```ps1
    git clone https://github.com/Aluerie/AlueBot
-   mv /AlueBot /LueBot # for better glance value against my own AluBot project
-   cd ./Irene_s_Bot
+   mv AlueBot LueBot # for better glance value against my own AluBot project
+   cd ./LueBot
    ```
 2. Set up venv with
 
