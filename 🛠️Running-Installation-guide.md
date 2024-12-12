@@ -8,7 +8,8 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 1. Clone the repository with 
    
    ```ps1
-   git clone https://github.com/Aluerie/Irene_s_Bot
+   git clone https://github.com/Aluerie/AlueBot
+   mv /AlueBot /LueBot # for better glance value against my own AluBot project
    cd ./Irene_s_Bot
    ```
 2. Set up venv with
