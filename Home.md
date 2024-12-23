@@ -1,1 +1,1 @@
-Welcome to the Irene_s_Bot wiki!
+Welcome to the AlueBot wiki!
