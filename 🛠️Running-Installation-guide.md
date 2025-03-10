@@ -14,7 +14,7 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 2. Set up venv with
 
     ```ps1
-    python3 -m venv venv
+    python3.12 -m venv venv
     ```
 3. Activate the venv with
 
@@ -26,7 +26,7 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 4. Install dependencies with
     ```ps1 
-    python3 -m pip install -U -r requirements.txt
+    python3.12 -m pip install -U -r requirements.txt
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the config parameters, credentials and passwords in it.
 
@@ -36,17 +36,17 @@ I would probably prefer if you don't run an instance of my bot. I wish you could
 
 Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python __main__.py` to run the bot locally. 
 
-1. Use `sudo nano /etc/systemd/system/luebot.service` and paste the following text into it
+1. Use `sudo nano /etc/systemd/system/irebot.service` and paste the following text into it
 
 ```ini
 [Unit]
-Description=luebot
+Description=irebot
 After=network-online.target
 
 [Service]
 Type=simple
-WorkingDirectory=/home/ubuntu/LueBot/
-ExecStart=/home/ubuntu/LueBot/venv/bin/python3.12 __main__.py
+WorkingDirectory=/home/ubuntu/IreBot/
+ExecStart=/home/ubuntu/IreBot/venv/bin/python3.12 __main__.py
 User=ubuntu
 Restart=always
 RestartSec=10
@@ -60,13 +60,13 @@ sudo systemctl daemon-reload
 ```
 3. Enable the service on the boot with 
 ```bash
-sudo systemctl enable luebot
+sudo systemctl enable irebot
 ```
 4. Now cook-book for commands which are somewhat self-explanatory
 ```
-sudo systemctl start luebot
-sudo systemctl restart luebot
-sudo systemctl stop luebot
-sudo systemctl status luebot
-sudo journalctl -u luebot -e
+sudo systemctl start irebot
+sudo systemctl restart irebot
+sudo systemctl stop irebot
+sudo systemctl status irebot
+sudo journalctl -u irebot -e
 ```
