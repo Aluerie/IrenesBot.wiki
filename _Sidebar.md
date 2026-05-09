@@ -6,6 +6,8 @@
 
 ## ⚒️ For developers
 
-* [🛠️Running Installation guide](https://github.com/Aluerie/IreBot/wiki/%F0%9F%9B%A0%EF%B8%8FRunning-Installation-guide)
+* [🛠️Running Installation guide](https://github.com/Aluerie/IreBot/wiki/🛠️-Running-Installation-guide)
 
 ## 🌈 For myself
+
+* [🌈 For Myself](https://github.com/Aluerie/IreBot/wiki/🌈-For-Myself)
