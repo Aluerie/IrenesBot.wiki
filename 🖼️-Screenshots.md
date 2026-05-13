@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD041 -->
 
-Just some things that are probably only ever going to be useful only for myself, but I don't really have any better place to write them down. Maybe I should hide them as markdown files in respective folders, idk.
-
 ## Screenshots for "Showcase" column at [aluerie.github.io/IreBot](<https://aluerie.github.io/IreBot>)
 
 If we ever just need to slightly edit the showcase column there then these texts are a raw copy paste for them.
