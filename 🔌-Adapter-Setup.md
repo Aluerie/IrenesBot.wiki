@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-## Reminders For Myself
+## Reminders (for myself)
 
 1. If we switch `owner` parameter or default value - we have to run the bot with `force_subscribe=True` once.
     The conduits stay alive only for 72 hours.
@@ -20,6 +20,7 @@
         Ignore ngrok dashboard saying port 80, it's just an example.
 4. Simply run the bot, i.e. `uv run src/main.py`.
     Now users should be able to visit a link like this
-        local: <http://localhost:4343/oauth?scopes=channel:bot&force_verify=true>
-        ngrok: <https://parrot-thankful-trivially.ngrok-free.app/oauth?scopes=channel:bot&force_verify=true>
+    * local: <http://localhost:4343/oauth?scopes=channel:bot&force_verify=true>
+    * ngrok: <https://parrot-thankful-trivially.ngrok-free.app/oauth?scopes=channel:bot&force_verify=true>
+
     to authorize the bot. Note, to get a proper link with ALL proper scopes - launch the bot in `-s` (`--scopes-only`) mode.

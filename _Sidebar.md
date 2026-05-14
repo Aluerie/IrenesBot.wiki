@@ -10,7 +10,7 @@
 
 ## 🌈 For myself
 
-These are useful only for myself, but I don't really have any better place to keep them. idk.
+These are useful only for myself, but I don't really have any better place to keep them.
 
 * [🖼️ Making Screenshots for webpage](https://github.com/Aluerie/IreBot/wiki/🖼️-Screenshots)
 * [🔌 Adapter Setup](https://github.com/Aluerie/IreBot/wiki/🔌-Adapter-Setup)
